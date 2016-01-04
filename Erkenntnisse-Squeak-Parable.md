@@ -1,0 +1,1 @@
+* [hpi-swa/smalltalkCI#30](https://github.com/hpi-swa/smalltalkCI/issues/30)
